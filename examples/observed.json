@@ -1,0 +1,38 @@
+[
+  {
+    "Account": "Lab-01",
+    "Scope": "In scope",
+    "Observed": "Applied",
+    "Result": "Expected"
+  },
+  {
+    "Account": "Lab-02",
+    "Scope": "Group filter",
+    "Observed": "Absent",
+    "Result": "Expected"
+  },
+  {
+    "Account": "Lab-03",
+    "Scope": "Different OU",
+    "Observed": "Absent",
+    "Result": "Expected"
+  },
+  {
+    "Account": "Lab-04",
+    "Scope": "GPO rights",
+    "Observed": "Absent",
+    "Result": "Expected"
+  },
+  {
+    "Account": "Lab-05",
+    "Scope": "In scope",
+    "Observed": "Absent",
+    "Result": "Investigate"
+  },
+  {
+    "Account": "Lab-06",
+    "Scope": "In scope",
+    "Observed": "Unknown",
+    "Result": "Collect RSoP"
+  }
+]

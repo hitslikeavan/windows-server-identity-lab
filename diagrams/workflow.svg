@@ -1,0 +1,111 @@
+<svg width="329pt" height="374pt"
+ viewBox="0.00 0.00 329.00 374.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 360.84)">
+<title>Project workflow</title>
+<polygon fill="#f7fafc" stroke="none" points="-12.96,12.96 -12.96,-360.84 316.03,-360.84 316.03,12.96 -12.96,12.96"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M233.25,-347.88C233.25,-347.88 69.83,-347.88 69.83,-347.88 63.83,-347.88 57.83,-341.88 57.83,-335.88 57.83,-335.88 57.83,-323.88 57.83,-323.88 57.83,-317.88 63.83,-311.88 69.83,-311.88 69.83,-311.88 233.25,-311.88 233.25,-311.88 239.25,-311.88 245.25,-317.88 245.25,-323.88 245.25,-323.88 245.25,-335.88 245.25,-335.88 245.25,-341.88 239.25,-347.88 233.25,-347.88"/>
+<text xml:space="preserve" text-anchor="middle" x="151.54" y="-325.68" font-family="Arial" font-size="14.00" fill="#17394c">Isolated VMware network</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M164.14,-290.88C164.14,-290.88 20.94,-290.88 20.94,-290.88 14.94,-290.88 8.94,-284.88 8.94,-278.88 8.94,-278.88 8.94,-266.88 8.94,-266.88 8.94,-260.88 14.94,-254.88 20.94,-254.88 20.94,-254.88 164.14,-254.88 164.14,-254.88 170.14,-254.88 176.14,-260.88 176.14,-266.88 176.14,-266.88 176.14,-278.88 176.14,-278.88 176.14,-284.88 170.14,-290.88 164.14,-290.88"/>
+<text xml:space="preserve" text-anchor="middle" x="92.54" y="-268.68" font-family="Arial" font-size="14.00" fill="#17394c">Windows Server 2022</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M132.87,-311.48C128.03,-306.96 122.74,-302.03 117.62,-297.26"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="119.44,-295.7 112.84,-292.8 116.19,-299.18 119.44,-295.7"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M291.07,-233.88C291.07,-233.88 172.01,-233.88 172.01,-233.88 166.01,-233.88 160.01,-227.88 160.01,-221.88 160.01,-221.88 160.01,-209.88 160.01,-209.88 160.01,-203.88 166.01,-197.88 172.01,-197.88 172.01,-197.88 291.07,-197.88 291.07,-197.88 297.07,-197.88 303.07,-203.88 303.07,-209.88 303.07,-209.88 303.07,-221.88 303.07,-221.88 303.07,-227.88 297.07,-233.88 291.07,-233.88"/>
+<text xml:space="preserve" text-anchor="middle" x="231.54" y="-211.68" font-family="Arial" font-size="14.00" fill="#17394c">Windows 11 client</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M169.61,-311.44C175.63,-305.22 182.17,-297.98 187.54,-290.88 199.18,-275.49 210.27,-256.8 218.4,-242.06"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="220.44,-243.29 221.59,-236.18 216.26,-241.02 220.44,-243.29"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M126.4,-233.88C126.4,-233.88 16.68,-233.88 16.68,-233.88 10.68,-233.88 4.68,-227.88 4.68,-221.88 4.68,-221.88 4.68,-209.88 4.68,-209.88 4.68,-203.88 10.68,-197.88 16.68,-197.88 16.68,-197.88 126.4,-197.88 126.4,-197.88 132.4,-197.88 138.4,-203.88 138.4,-209.88 138.4,-209.88 138.4,-221.88 138.4,-221.88 138.4,-227.88 132.4,-233.88 126.4,-233.88"/>
+<text xml:space="preserve" text-anchor="middle" x="71.54" y="-211.68" font-family="Arial" font-size="14.00" fill="#17394c">AD DS and DNS</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M85.9,-254.48C84.44,-250.67 82.87,-246.55 81.32,-242.5"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="83.62,-241.84 78.97,-236.34 79.17,-243.54 83.62,-241.84"/>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M287.68,-176.88C287.68,-176.88 169.4,-176.88 169.4,-176.88 163.4,-176.88 157.4,-170.88 157.4,-164.88 157.4,-164.88 157.4,-139.44 157.4,-139.44 157.4,-133.44 163.4,-127.44 169.4,-127.44 169.4,-127.44 287.68,-127.44 287.68,-127.44 293.68,-127.44 299.68,-133.44 299.68,-139.44 299.68,-139.44 299.68,-164.88 299.68,-164.88 299.68,-170.88 293.68,-176.88 287.68,-176.88"/>
+<text xml:space="preserve" text-anchor="middle" x="228.54" y="-156.36" font-family="Arial" font-size="14.00" fill="#17394c">Resolve controller</text>
+<text xml:space="preserve" text-anchor="middle" x="228.54" y="-139.56" font-family="Arial" font-size="14.00" fill="#17394c">records</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M230.69,-197.36C230.51,-193.73 230.32,-189.8 230.13,-185.83"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="232.52,-185.97 229.81,-179.29 227.76,-186.2 232.52,-185.97"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M116.11,-197.36C129.34,-192.16 144.17,-186.33 158.6,-180.65"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="159.14,-183 164.6,-178.3 157.4,-178.57 159.14,-183"/>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M131.08,-106.44C131.08,-106.44 12,-106.44 12,-106.44 6,-106.44 0,-100.44 0,-94.44 0,-94.44 0,-69 0,-69 0,-63 6,-57 12,-57 12,-57 131.08,-57 131.08,-57 137.08,-57 143.08,-63 143.08,-69 143.08,-69 143.08,-94.44 143.08,-94.44 143.08,-100.44 137.08,-106.44 131.08,-106.44"/>
+<text xml:space="preserve" text-anchor="middle" x="71.54" y="-85.92" font-family="Arial" font-size="14.00" fill="#17394c">OU link and group</text>
+<text xml:space="preserve" text-anchor="middle" x="71.54" y="-69.12" font-family="Arial" font-size="14.00" fill="#17394c">permissions</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M71.54,-197.33C71.54,-176.6 71.54,-141.68 71.54,-115.82"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="73.92,-116.01 71.54,-109.21 69.16,-116.01 73.92,-116.01"/>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M280.3,-99.72C280.3,-99.72 176.78,-99.72 176.78,-99.72 170.78,-99.72 164.78,-93.72 164.78,-87.72 164.78,-87.72 164.78,-75.72 164.78,-75.72 164.78,-69.72 170.78,-63.72 176.78,-63.72 176.78,-63.72 280.3,-63.72 280.3,-63.72 286.3,-63.72 292.3,-69.72 292.3,-75.72 292.3,-75.72 292.3,-87.72 292.3,-87.72 292.3,-93.72 286.3,-99.72 280.3,-99.72"/>
+<text xml:space="preserve" text-anchor="middle" x="228.54" y="-77.52" font-family="Arial" font-size="14.00" fill="#17394c">Join and sign in</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M228.54,-126.84C228.54,-121.09 228.54,-114.93 228.54,-109.1"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="230.92,-109.22 228.54,-102.42 226.16,-109.22 230.92,-109.22"/>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M223.08,-36C223.08,-36 76,-36 76,-36 70,-36 64,-30 64,-24 64,-24 64,-12 64,-12 64,-6 70,0 76,0 76,0 223.08,0 223.08,0 229.08,0 235.08,-6 235.08,-12 235.08,-12 235.08,-24 235.08,-24 235.08,-30 229.08,-36 223.08,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="149.54" y="-13.8" font-family="Arial" font-size="14.00" fill="#17394c">Resultant Set of Policy</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M206.11,-63.2C197.69,-56.62 187.99,-49.04 179.02,-42.03"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="180.52,-40.18 173.69,-37.87 177.59,-43.93 180.52,-40.18"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M101.92,-56.68C108.07,-51.82 114.52,-46.71 120.62,-41.89"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="122.06,-43.78 125.91,-37.7 119.1,-40.05 122.06,-43.78"/>
+</g>
+</g>
+</svg>

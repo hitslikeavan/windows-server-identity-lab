@@ -1,0 +1,7 @@
+Account,UserOU,GroupEligible,ReadApply,Observed
+Lab-01,Users/West,Yes,Yes,Applied
+Lab-02,Users/West,No,Yes,Absent
+Lab-03,Users/East,Yes,Yes,Absent
+Lab-04,Users/West,Yes,No,Absent
+Lab-05,Users/West,Yes,Yes,Absent
+Lab-06,Users/West,Yes,Yes,Unknown
